@@ -1,0 +1,6 @@
+{
+  "name": "항공편 지연·결항 셀프 처리 서비스",
+  "description": "국내선 LCC 항공편 지연/결항 시 승객이 직접 대체편 예약, 환불 요청, 대기 등록, 직원 도움을 요청할 수 있는 셀프 서비스 포털",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
